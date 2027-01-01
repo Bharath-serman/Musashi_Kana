@@ -620,7 +620,7 @@ export default function AdminPage() {
           <div className="avatar-square">学</div>
           <div>
             <h1>Dashboard</h1>
-            <p>Signed in as <span className="highlight">{username}</span> • Manage N5/N4 database collections</p>
+            <p>Signed in as <span className="highlight">{username}</span></p>
           </div>
         </div>
         <button onClick={handleLogout} className="logout-btn">
@@ -727,7 +727,6 @@ export default function AdminPage() {
 
             {/* Add Record */}
             <button onClick={handleAddNew} className="add-btn" disabled={!serviceKeyConfigured}>
-              <Plus size={18} />
               <span>Add New Item</span>
             </button>
           </div>
@@ -1392,7 +1391,6 @@ export default function AdminPage() {
                 Cancel
               </button>
               <button type="submit" disabled={isSaving} className="save-btn">
-                {isSaving ? <RefreshCw className="spin" size={16} /> : <Save size={16} />}
                 <span>Save Record</span>
               </button>
             </div>
